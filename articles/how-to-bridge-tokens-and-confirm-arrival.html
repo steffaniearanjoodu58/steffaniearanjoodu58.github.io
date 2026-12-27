@@ -12,26 +12,21 @@
 <meta property="og:description" content="Bridging ETH is simple: one deposit transaction and no approval. Bridging an ERC-20 token like USDC or USDT adds an approval step and a few extra things to check. This guide…">
 <meta property="og:url" content="https://steffaniearanjoodu58.github.io/articles/how-to-bridge-tokens-and-confirm-arrival.html">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='8'%20fill='%2334d399'/%3E%3Ctext%20x='16'%20y='21'%20font-size='13'%20font-family='Arial'%20font-weight='700'%20text-anchor='middle'%20fill='%23061018'%3EWN%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='7'%20fill='%231d4ed8'/%3E%3Ctext%20x='16'%20y='21'%20font-size='12'%20font-family='Arial'%20font-weight='700'%20text-anchor='middle'%20fill='%23fff'%3EWN%3C/text%3E%3C/svg%3E">
 <link rel="alternate" type="application/rss+xml" title="Web3 Chain News" href="../feed.xml">
-<style>:root{--accent:#34d399;--accent2:#10b981}</style>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
-<body>
-<div class="ticker"><div class="wrap">
-<span class="ticker-label">Bridge desk</span>
-<span>Across Bridge</span><span class="ticker-sep">·</span><span>Stargate</span><span class="ticker-sep">·</span><span>Relay</span><span class="ticker-sep">·</span><span>Arbitrum</span><span class="ticker-sep">·</span><span>Base</span><span class="ticker-sep">·</span><span>USDC</span>
-<span class="ticker-right">Guides &amp; News</span>
-</div></div>
-<header class="site-header"><div class="wrap header-inner">
-<a class="brand" href="../index.html"><span class="logo">WN</span><span class="brand-text"><strong>Web3 Chain News</strong><small>Guides, lists and news from the multichain economy</small></span></a>
-<nav class="nav"><a href="../index.html">Home</a><a href="../archive.html">Archive</a><a href="../about.html">About</a><a class="nav-cta" href="#network">Network</a></nav>
-</div></header>
-<main class="wrap">
-<nav class="crumbs"><a href="../index.html">Home</a> / <a href="../archive.html">Archive</a> / <span>How to Bridge Tokens with Across Bridge and Confirm Arrival</span></nav>
+<body class="t-portal">
+<header class="topbar"><div class="wrap topbar-in">
+<a class="brand" href="../index.html"><span class="brand-mark">WN</span><span class="brand-name">Web3 Chain News</span></a>
+<nav class="topnav"><a href="../index.html">Home</a><a href="../archive.html">Archive</a><a href="../about.html">About</a></nav></div></header>
+<div class="strip"><div class="wrap">Guides · Route lists · Multichain news</div></div><main class="wrap">
+<nav class="crumbs"><a href="../index.html">Home</a><span>/</span><a href="../archive.html">Archive</a><span>/</span><span class="crumb-here">How to Bridge Tokens with Across Bridge and Confirm Arrival</span></nav>
 <article class="post">
-<header class="post-head"><span class="chip">Guides</span><h1>How to Bridge Tokens with Across Bridge and Confirm Arrival</h1>
-<div class="meta">By Web3 Chain News Desk <span class="dot">·</span> Dec 30, 2026 <span class="dot">·</span> 3 min read</div></header>
+<header class="post-head"><span class="kicker">Guides</span>
+<h1>How to Bridge Tokens with Across Bridge and Confirm Arrival</h1>
+<p class="dek">Bridging ETH is simple: one deposit transaction and no approval. Bridging an ERC-20 token like USDC or USDT adds an approval step and a few extra things to check. This guide…</p>
+<div class="meta"><span>By Web3 Chain News Team</span><span class="dot">·</span><span>Dec 30, 2026</span><span class="dot">·</span><span>3 min read</span></div></header>
 <div class="post-body"><h1>How to Bridge Tokens with Across Bridge and Confirm Arrival</h1>
 <p>Bridging ETH is simple: one deposit transaction and no approval. Bridging an ERC-20 token like USDC or USDT adds an approval step and a few extra things to check. This guide walks through the full flow on <a href="https://acrossbridge.io/?utm_source=github_pages&amp;utm_medium=article">Across Bridge</a>, including how to confirm the tokens actually arrived on the destination chain.</p>
 <h2>Before you start</h2>
@@ -82,32 +77,29 @@
 </ul>
 <h2>Bottom line</h2>
 <p>Bridging ERC-20 tokens through Across is two source transactions (approve + deposit) plus one relayer fill on the destination. Confirm the arrival by checking the destination fill hash and the token contract — not just the source receipt. That is the entire check, and it prevents almost every "my tokens are missing" panic.</p></div>
-<div class="author-box"><strong>Web3 Chain News Desk</strong>Web3 Chain News publishes practical guides and roundups for people who move assets across chains: step-by-step walkthroughs, route options and checklists.</div>
-<section class="related"><h2>Related reading</h2><div class="cards">
-<article class="card"><span class="src">Onchain Wire</span><span class="chip">Troubleshooting</span><h3><a href="https://ailasukup997.github.io/articles/recover-from-across-bridge-failed-error.html">How to Recover from an Across Bridge Transaction Failed Error</a></h3><p>A red &quot;transaction failed&quot; message is scary, especially when real money is involved. The good news: on an intent-based bridge like Across, most failures happen before any…</p><div class="meta">Dec 27, 2026 <span class="dot">·</span> 3 min read</div></article>
-<article class="card"><span class="src">Onchain Wire</span><span class="chip">Troubleshooting</span><h3><a href="https://ailasukup997.github.io/articles/across-bridge-stuck-transaction.html">Across Bridge Stuck Transaction: What to Check</a></h3><p>You sent a transfer, the wallet shows a hash, and nothing is arriving. Is it stuck? Is it lost? Do you need to resend? The answer depends on where in the pipeline the…</p><div class="meta">Jan 10, 2027 <span class="dot">·</span> 3 min read</div></article>
-<article class="card"><span class="src">Bridge Pulse</span><span class="chip">Basics</span><h3><a href="https://bridgepulse.pages.dev/articles/does-across-bridge-require-a-wallet.html">Does Across Bridge Require a Wallet? What to Set Up First</a></h3><p>Yes — but not an account. There is no sign-up, no email, no KYC and no password. To use Across Bridge or any Across-based interface, you need a crypto wallet that can connect…</p><div class="meta">Dec 27, 2026 <span class="dot">·</span> 3 min read</div></article>
-</div></section>
-<p class="network-note">This desk is part of the <a href="#network">Crypto Bridge Desk network</a> — eight independent blogs covering bridges, routes and fees.</p>
+<aside class="author-box"><strong>Web3 Chain News Team</strong><span>Web3 Chain News publishes practical guides and roundups for people who move assets across chains: step-by-step walkthroughs, route options and checklists.</span></aside>
+<section class="related"><h2>Related reading</h2><div class="rel-grid"><a class="rel-card" href="https://ailasukup997.github.io/articles/recover-from-across-bridge-failed-error.html"><span class="rel-src">Onchain Wire</span><strong>How to Recover from an Across Bridge Transaction Failed Error</strong><span class="rel-meta">Troubleshooting · Dec 27, 2026</span></a>
+<a class="rel-card" href="https://ailasukup997.github.io/articles/across-bridge-stuck-transaction.html"><span class="rel-src">Onchain Wire</span><strong>Across Bridge Stuck Transaction: What to Check</strong><span class="rel-meta">Troubleshooting · Jan 10, 2027</span></a>
+<a class="rel-card" href="https://bridgepulse.pages.dev/articles/does-across-bridge-require-a-wallet.html"><span class="rel-src">Bridge Pulse</span><strong>Does Across Bridge Require a Wallet? What to Set Up First</strong><span class="rel-meta">Basics · Dec 27, 2026</span></a></div></section>
+<p class="net-note">This desk is part of the <a href="#network">Crypto Bridge Desk network</a> — eight independent blogs covering bridges, routes and fees.</p>
 </article>
 </main>
 <footer class="site-footer" id="network"><div class="wrap">
-<div class="foot-grid">
-<div><div class="foot-brand"><span class="logo">WN</span><strong>Web3 Chain News</strong></div>
-<p style="margin:0;max-width:38ch">Web3 Chain News publishes practical guides and roundups for people who move assets across chains: step-by-step walkthroughs, route options and checklists.</p></div>
-<div><h4>The Crypto Bridge Desk network</h4><ul><li><a href="https://mackesygenna830.github.io/index.html">Bridge Briefing</a> <span style="opacity:.55">— Security &amp; Comparisons</span></li>
-<li><a href="https://ailasukup997.github.io/index.html">Onchain Wire</a> <span style="opacity:.55">— Troubleshooting</span></li>
-<li><a href="https://rocchiwesley809.github.io/index.html">CryptoRoute</a> <span style="opacity:.55">— Routes &amp; Chains</span></li>
-<li><a href="https://bridgepulse.pages.dev/index.html">Bridge Pulse</a> <span style="opacity:.55">— Basics</span></li>
-<li><a href="https://ledgerlane-ehp.pages.dev/index.html">Ledger Lane</a> <span style="opacity:.55">— Fees &amp; Business</span></li>
-<li><a href="https://tokenroute.pages.dev/index.html">TokenRoute</a> <span style="opacity:.55">— Developers &amp; Product</span></li>
-<li><a href="https://blockbriefing.pages.dev/index.html">Block Briefing</a> <span style="opacity:.55">— Comparisons &amp; Timing</span></li></ul></div>
-<div><h4>From sister desks</h4><ul><li><a href="https://rocchiwesley809.github.io/articles/across-bridge-supported-chains.html">Across Bridge Supported Chains in 2026</a></li>
+<div class="f-grid">
+<div class="f-about"><strong>Web3 Chain News</strong><p>Web3 Chain News publishes practical guides and roundups for people who move assets across chains: step-by-step walkthroughs, route options and checklists.</p></div>
+<div><h4>More from the network</h4><ul class="f-net"><li><a href="https://mackesygenna830.github.io/index.html">Bridge Briefing</a><span class="f-focus">Security &amp; Comparisons</span></li>
+<li><a href="https://ailasukup997.github.io/index.html">Onchain Wire</a><span class="f-focus">Troubleshooting</span></li>
+<li><a href="https://rocchiwesley809.github.io/index.html">CryptoRoute</a><span class="f-focus">Routes &amp; Chains</span></li>
+<li><a href="https://bridgepulse.pages.dev/index.html">Bridge Pulse</a><span class="f-focus">Basics</span></li>
+<li><a href="https://ledgerlane-ehp.pages.dev/index.html">Ledger Lane</a><span class="f-focus">Fees &amp; Business</span></li>
+<li><a href="https://tokenroute.pages.dev/index.html">TokenRoute</a><span class="f-focus">Developers &amp; Product</span></li>
+<li><a href="https://blockbriefing.pages.dev/index.html">Block Briefing</a><span class="f-focus">Comparisons &amp; Timing</span></li></ul></div>
+<div><h4>Latest from the network</h4><ul class="f-pop"><li><a href="https://rocchiwesley809.github.io/articles/across-bridge-supported-chains.html">Across Bridge Supported Chains in 2026</a></li>
 <li><a href="https://tokenroute.pages.dev/articles/across-bridge-api-vs-sdk-vs-widget.html">Across Bridge API vs SDK vs Widget: Which Integration Fits</a></li>
 <li><a href="https://ailasukup997.github.io/articles/across-bridge-stuck-transaction.html">Across Bridge Stuck Transaction: What to Check</a></li>
 <li><a href="https://blockbriefing.pages.dev/articles/how-long-does-across-bridge-take.html">How Long Does an Across Bridge Transfer Take?</a></li></ul></div>
 </div>
-<div class="foot-bottom"><span>© 2026 Web3 Chain News · Independent crypto news &amp; guides · Not financial advice.</span>
+<div class="f-bottom"><span>© 2026 Web3 Chain News · Independent crypto desk · Not financial advice.</span>
 <span><a href="../sitemap.xml">Sitemap</a> · <a href="../feed.xml">RSS</a> · <a href="../about.html">About</a></span></div>
 </div></footer>
 </body></html>
