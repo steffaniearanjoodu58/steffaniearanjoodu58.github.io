@@ -5,16 +5,23 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bridged vs Native Tokens — Why You End Up With Two Versions of the Same Coin — Web3 Chain News</title>
 <meta name="description" content="You bridge 200 USDC to an L2, open your wallet, and find two tokens that both claim to be dollars. One came from the bridge. The other may have been sitting there, or gets…">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
 <link rel="canonical" href="https://steffaniearanjoodu58.github.io/articles/wn-bridged-vs-native-tokens.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Web3 Chain News">
+<meta property="og:locale" content="en_US">
 <meta property="og:title" content="Bridged vs Native Tokens — Why You End Up With Two Versions of the Same Coin — Web3 Chain News">
 <meta property="og:description" content="You bridge 200 USDC to an L2, open your wallet, and find two tokens that both claim to be dollars. One came from the bridge. The other may have been sitting there, or gets…">
 <meta property="og:url" content="https://steffaniearanjoodu58.github.io/articles/wn-bridged-vs-native-tokens.html">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Bridged vs Native Tokens — Why You End Up With Two Versions of the Same Coin — Web3 Chain News">
+<meta name="twitter:description" content="You bridge 200 USDC to an L2, open your wallet, and find two tokens that both claim to be dollars. One came from the bridge. The other may have been sitting there, or gets…">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='7'%20fill='%231d4ed8'/%3E%3Ctext%20x='16'%20y='21'%20font-size='12'%20font-family='Arial'%20font-weight='700'%20text-anchor='middle'%20fill='%23fff'%3EWN%3C/text%3E%3C/svg%3E">
 <link rel="alternate" type="application/rss+xml" title="Web3 Chain News" href="../feed.xml">
 <link rel="stylesheet" href="../assets/style.css">
+<meta property="article:published_time" content="2026-11-22T10:35:00+00:00">
+<meta property="article:section" content="Explainer">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://steffaniearanjoodu58.github.io/articles/wn-bridged-vs-native-tokens.html#article", "headline": "Bridged vs Native Tokens — Why You End Up With Two Versions of the Same Coin", "description": "You bridge 200 USDC to an L2, open your wallet, and find two tokens that both claim to be dollars. One came from the bridge. The other may have been sitting there, or gets…", "datePublished": "2026-11-22T10:35:00+00:00", "dateModified": "2026-11-22T10:35:00+00:00", "inLanguage": "en", "articleSection": "Explainer", "url": "https://steffaniearanjoodu58.github.io/articles/wn-bridged-vs-native-tokens.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://steffaniearanjoodu58.github.io/articles/wn-bridged-vs-native-tokens.html"}, "author": {"@type": "Organization", "name": "Web3 Chain News Team"}, "publisher": {"@type": "Organization", "name": "Web3 Chain News", "url": "https://steffaniearanjoodu58.github.io/"}, "isPartOf": {"@type": "Blog", "name": "Web3 Chain News", "url": "https://steffaniearanjoodu58.github.io/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://steffaniearanjoodu58.github.io/index.html"}, {"@type": "ListItem", "position": 2, "name": "Archive", "item": "https://steffaniearanjoodu58.github.io/archive.html"}, {"@type": "ListItem", "position": 3, "name": "Bridged vs Native Tokens — Why You End Up With Two Versions of the Same Coin", "item": "https://steffaniearanjoodu58.github.io/articles/wn-bridged-vs-native-tokens.html"}]}]}</script>
 </head>
 <body class="t-portal">
 <header class="topbar"><div class="wrap topbar-in">
@@ -34,7 +41,7 @@
 <p>A native token is issued on the chain where you are standing, in the way that chain's users expect. For ETH on a rollup, native means the chain's own gas coin, which the rollup's canonical bridge backs with ETH locked on Ethereum. For USDC, native means the issuer, Circle, authorized that supply directly on the destination chain. The token can be redeemed with the issuer or used as the chain's first-class dollar.</p>
 <p>Native does not mean "created out of thin air." It means the chain and the issuer recognize the token as the real thing on that network, with the redemption route that implies.</p>
 <h2>Bridged Means a Receipt With a Story</h2>
-<p>Bridging usually works one of two ways. A pooled bridge locks or burns your token on the source chain and mints a representation on the destination. A burn-and-mint bridge, like the issuer-run CCTP for USDC, burns on the source and mints native supply on the other side.</p>
+<p>Bridging usually works one of two ways. If the mechanics are still fuzzy, <a href="https://bridgepulse.pages.dev/articles/bp-what-is-a-cross-chain-bridge.html">What Is a Cross-Chain Bridge? Plain English, No Jargon</a> walks through the basics first. A pooled bridge locks or burns your token on the source chain and mints a representation on the destination. A burn-and-mint bridge, like the issuer-run CCTP for USDC documented in <a href="https://developers.circle.com/cctp">Circle's CCTP developer documentation</a>, burns on the source and mints native supply on the other side.</p>
 <p>Pooled bridges create a second token. The contract on the destination holds a promise: redeem this and get the original back. If the bridge is honest and liquid, the promise is good. If the bridge contract is exploited, the promise is only as strong as the bridge's reserves. That is the entire difference in one sentence: native tokens rely on the issuer; bridged tokens rely on the bridge.</p>
 <h2>Why the Two Don't Merge</h2>
 <p>Bridged versions existed before native ones on many chains, so apps, liquidity pools and users built around them. Moving everyone to the new contract takes years. In the meantime, the two versions sit side by side.</p>
